@@ -21,29 +21,29 @@
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformsturnstile/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             },
             {
                 "name": "gppackagist/gravityformsturnstile",
-                "version": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0",
-                "version_normalized": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0",
+                "version": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
+                "version_normalized": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/gravityformsturnstile.git",
-                    "reference": "71dd5922c731714c889159fd9eb3ae152e17f933"
+                    "reference": "3f3b4b124d6cbe325ded4f96e9ee9f3f0c5e470a"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformsturnstile/zipball/71dd5922c731714c889159fd9eb3ae152e17f933",
-                    "reference": "71dd5922c731714c889159fd9eb3ae152e17f933",
+                    "url": "https://api.github.com/repos/gppackagist/gravityformsturnstile/zipball/3f3b4b124d6cbe325ded4f96e9ee9f3f0c5e470a",
+                    "reference": "3f3b4b124d6cbe325ded4f96e9ee9f3f0c5e470a",
                     "shasum": ""
                 },
-                "time": "2026-10-10T01:24:21+00:00",
+                "time": "2026-11-21T01:22:58+00:00",
                 "type": "wordpress-plugin",
                 "support": {
-                    "source": "https://github.com/gppackagist/gravityformsturnstile/tree/dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0"
+                    "source": "https://github.com/gppackagist/gravityformsturnstile/tree/dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             },
             {
                 "name": "gppackagist/gravityformsturnstile",
@@ -66,7 +66,7 @@
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformsturnstile/tree/1.5.1"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             }
         ]
     }

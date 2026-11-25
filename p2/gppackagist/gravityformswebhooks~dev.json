@@ -3,47 +3,47 @@
         "gppackagist/gravityformswebhooks": [
             {
                 "name": "gppackagist/gravityformswebhooks",
-                "version": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
-                "version_normalized": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
+                "version": "dev-dependabot/github_actions/actions/create-github-app-token-3.4.0",
+                "version_normalized": "dev-dependabot/github_actions/actions/create-github-app-token-3.4.0",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "83588b6cae089f90b18293ab1f6b687d250dd90b"
+                    "reference": "530a66015b4b578bb562c7bb50aa30b6bd74c0bf"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/83588b6cae089f90b18293ab1f6b687d250dd90b",
-                    "reference": "83588b6cae089f90b18293ab1f6b687d250dd90b",
+                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/530a66015b4b578bb562c7bb50aa30b6bd74c0bf",
+                    "reference": "530a66015b4b578bb562c7bb50aa30b6bd74c0bf",
                     "shasum": ""
                 },
-                "time": "2026-10-17T17:42:31+00:00",
+                "time": "2026-11-21T17:43:01+00:00",
                 "type": "wordpress-plugin",
                 "support": {
-                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0"
+                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/actions/create-github-app-token-3.4.0"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             },
             {
                 "name": "gppackagist/gravityformswebhooks",
-                "version": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0",
-                "version_normalized": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0",
+                "version": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
+                "version_normalized": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "a2411674cef3cdfc86b2e1565275728f9be89ec0"
+                    "reference": "f1b19e60c8cebc9a60961240bd84e5b59da22923"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/a2411674cef3cdfc86b2e1565275728f9be89ec0",
-                    "reference": "a2411674cef3cdfc86b2e1565275728f9be89ec0",
+                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/f1b19e60c8cebc9a60961240bd84e5b59da22923",
+                    "reference": "f1b19e60c8cebc9a60961240bd84e5b59da22923",
                     "shasum": ""
                 },
-                "time": "2026-10-10T17:44:51+00:00",
+                "time": "2026-11-21T17:42:57+00:00",
                 "type": "wordpress-plugin",
                 "support": {
-                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.0"
+                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             },
             {
                 "name": "gppackagist/gravityformswebhooks",
@@ -66,7 +66,7 @@
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformswebhooks/tree/main"
                 },
-                "published-time": "2026-11-20T12:44:50+00:00"
+                "published-time": "2026-11-25T14:09:57+00:00"
             }
         ]
     }
