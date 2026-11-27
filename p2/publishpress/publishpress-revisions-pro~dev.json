@@ -24,7 +24,7 @@
                     "source": "https://github.com/gppackagist/publishpress-revisions-pro/tree/claude/pin-v1.1.1",
                     "issues": "https://github.com/gppackagist/publishpress-revisions-pro/issues"
                 },
-                "published-time": "2026-11-25T14:09:57+00:00"
+                "published-time": "2026-11-27T03:30:31+00:00"
             },
             {
                 "name": "publishpress/publishpress-revisions-pro",
@@ -49,7 +49,7 @@
                     "source": "https://github.com/gppackagist/publishpress-revisions-pro/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0",
                     "issues": "https://github.com/gppackagist/publishpress-revisions-pro/issues"
                 },
-                "published-time": "2026-11-25T14:09:57+00:00"
+                "published-time": "2026-11-27T03:30:31+00:00"
             },
             {
                 "name": "publishpress/publishpress-revisions-pro",
@@ -58,24 +58,24 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/publishpress-revisions-pro.git",
-                    "reference": "938d738f82507a22590d794dfb525d2e31517d02"
+                    "reference": "4692cf5f624c1342d9b5d1ad364e9850f0e42267"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/publishpress-revisions-pro/zipball/938d738f82507a22590d794dfb525d2e31517d02",
-                    "reference": "938d738f82507a22590d794dfb525d2e31517d02",
+                    "url": "https://api.github.com/repos/gppackagist/publishpress-revisions-pro/zipball/4692cf5f624c1342d9b5d1ad364e9850f0e42267",
+                    "reference": "4692cf5f624c1342d9b5d1ad364e9850f0e42267",
                     "shasum": ""
                 },
-                "time": "2026-11-25T14:08:54+00:00",
+                "time": "2026-11-27T02:47:07+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "PublishPress Revisions Pro",
                 "homepage": "https://publishpress.com/revisionary/",
                 "support": {
-                    "source": "https://github.com/gppackagist/publishpress-revisions-pro/tree/4.3.6",
+                    "source": "https://github.com/gppackagist/publishpress-revisions-pro/tree/main",
                     "issues": "https://github.com/gppackagist/publishpress-revisions-pro/issues"
                 },
-                "published-time": "2026-11-25T14:09:57+00:00"
+                "published-time": "2026-11-27T03:30:31+00:00"
             }
         ]
     }

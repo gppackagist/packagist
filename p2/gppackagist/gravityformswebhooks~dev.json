@@ -3,70 +3,26 @@
         "gppackagist/gravityformswebhooks": [
             {
                 "name": "gppackagist/gravityformswebhooks",
-                "version": "dev-dependabot/github_actions/actions/create-github-app-token-3.4.0",
-                "version_normalized": "dev-dependabot/github_actions/actions/create-github-app-token-3.4.0",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "530a66015b4b578bb562c7bb50aa30b6bd74c0bf"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/530a66015b4b578bb562c7bb50aa30b6bd74c0bf",
-                    "reference": "530a66015b4b578bb562c7bb50aa30b6bd74c0bf",
-                    "shasum": ""
-                },
-                "time": "2026-11-21T17:43:01+00:00",
-                "type": "wordpress-plugin",
-                "support": {
-                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/actions/create-github-app-token-3.4.0"
-                },
-                "published-time": "2026-11-25T14:09:57+00:00"
-            },
-            {
-                "name": "gppackagist/gravityformswebhooks",
-                "version": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
-                "version_normalized": "dev-dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1",
-                "source": {
-                    "type": "git",
-                    "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "f1b19e60c8cebc9a60961240bd84e5b59da22923"
-                },
-                "dist": {
-                    "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/f1b19e60c8cebc9a60961240bd84e5b59da22923",
-                    "reference": "f1b19e60c8cebc9a60961240bd84e5b59da22923",
-                    "shasum": ""
-                },
-                "time": "2026-11-21T17:42:57+00:00",
-                "type": "wordpress-plugin",
-                "support": {
-                    "source": "https://github.com/gppackagist/gravityformswebhooks/tree/dependabot/github_actions/gppackagist/github-action-update-plugins/dot-github/workflows/gravityforms-update.yml-1.1.1"
-                },
-                "published-time": "2026-11-25T14:09:57+00:00"
-            },
-            {
-                "name": "gppackagist/gravityformswebhooks",
                 "version": "dev-main",
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "677cee59691f986eae7b16c9b61591caef7678db"
+                    "reference": "6dd82110f2161c45d0662e34b7db85a651af1583"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/677cee59691f986eae7b16c9b61591caef7678db",
-                    "reference": "677cee59691f986eae7b16c9b61591caef7678db",
+                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/6dd82110f2161c45d0662e34b7db85a651af1583",
+                    "reference": "6dd82110f2161c45d0662e34b7db85a651af1583",
                     "shasum": ""
                 },
-                "time": "2026-10-03T12:02:35+00:00",
+                "time": "2026-11-27T02:47:37+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformswebhooks/tree/main"
                 },
-                "published-time": "2026-11-25T14:09:57+00:00"
+                "published-time": "2026-11-27T03:30:31+00:00"
             }
         ]
     }
