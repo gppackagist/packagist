@@ -24,7 +24,7 @@
                     "source": "https://github.com/gppackagist/publishpress-capabilities-pro/tree/2.52.0",
                     "issues": "https://github.com/gppackagist/publishpress-capabilities-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             },
             {
                 "name": "gppackagist/publishpress-capabilities-pro",
@@ -49,7 +49,7 @@
                     "source": "https://github.com/gppackagist/publishpress-capabilities-pro/tree/2.53.0",
                     "issues": "https://github.com/gppackagist/publishpress-capabilities-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             },
             {
                 "name": "gppackagist/publishpress-capabilities-pro",
@@ -74,7 +74,7 @@
                     "source": "https://github.com/gppackagist/publishpress-capabilities-pro/tree/2.54.0",
                     "issues": "https://github.com/gppackagist/publishpress-capabilities-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             },
             {
                 "name": "gppackagist/publishpress-capabilities-pro",
@@ -99,7 +99,32 @@
                     "source": "https://github.com/gppackagist/publishpress-capabilities-pro/tree/2.55.0",
                     "issues": "https://github.com/gppackagist/publishpress-capabilities-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
+            },
+            {
+                "name": "gppackagist/publishpress-capabilities-pro",
+                "version": "2.55.1",
+                "version_normalized": "2.55.1.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:gppackagist/publishpress-capabilities-pro.git",
+                    "reference": "533eea26092f7b5c701791102f5ac7dea533a2cd"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/gppackagist/publishpress-capabilities-pro/zipball/533eea26092f7b5c701791102f5ac7dea533a2cd",
+                    "reference": "533eea26092f7b5c701791102f5ac7dea533a2cd",
+                    "shasum": ""
+                },
+                "time": "2026-12-08T15:22:36+00:00",
+                "type": "wordpress-plugin",
+                "description": "PublishPress Capabilities Pro",
+                "homepage": "https://publishpress.com/capabilities/",
+                "support": {
+                    "source": "https://github.com/gppackagist/publishpress-capabilities-pro/tree/2.55.1",
+                    "issues": "https://github.com/gppackagist/publishpress-capabilities-pro/issues"
+                },
+                "published-time": "2026-12-08T15:23:36+00:00"
             }
         ]
     }

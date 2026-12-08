@@ -3,6 +3,29 @@
         "gppackagist/advanced-custom-fields-pro": [
             {
                 "name": "gppackagist/advanced-custom-fields-pro",
+                "version": "dev-claude/bump-update-plugins-v1.1.3",
+                "version_normalized": "dev-claude/bump-update-plugins-v1.1.3",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:gppackagist/advanced-custom-fields-pro.git",
+                    "reference": "f07874d80b10061a0ff08ef033a63372f308414e"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/gppackagist/advanced-custom-fields-pro/zipball/f07874d80b10061a0ff08ef033a63372f308414e",
+                    "reference": "f07874d80b10061a0ff08ef033a63372f308414e",
+                    "shasum": ""
+                },
+                "time": "2026-12-07T01:57:43+00:00",
+                "type": "wordpress-plugin",
+                "support": {
+                    "source": "https://github.com/gppackagist/advanced-custom-fields-pro/tree/claude/bump-update-plugins-v1.1.3",
+                    "issues": "https://github.com/gppackagist/advanced-custom-fields-pro/issues"
+                },
+                "published-time": "2026-12-08T15:23:36+00:00"
+            },
+            {
+                "name": "gppackagist/advanced-custom-fields-pro",
                 "version": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
                 "version_normalized": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
                 "source": {
@@ -22,7 +45,7 @@
                     "source": "https://github.com/gppackagist/advanced-custom-fields-pro/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0",
                     "issues": "https://github.com/gppackagist/advanced-custom-fields-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             },
             {
                 "name": "gppackagist/advanced-custom-fields-pro",
@@ -31,22 +54,22 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/advanced-custom-fields-pro.git",
-                    "reference": "c791ea86fa4062a427d4e88764507f8024ce1897"
+                    "reference": "2a24b8d7a5aa629ff4e2df30960c33200d31eb3d"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/advanced-custom-fields-pro/zipball/c791ea86fa4062a427d4e88764507f8024ce1897",
-                    "reference": "c791ea86fa4062a427d4e88764507f8024ce1897",
+                    "url": "https://api.github.com/repos/gppackagist/advanced-custom-fields-pro/zipball/2a24b8d7a5aa629ff4e2df30960c33200d31eb3d",
+                    "reference": "2a24b8d7a5aa629ff4e2df30960c33200d31eb3d",
                     "shasum": ""
                 },
-                "time": "2026-11-27T02:47:32+00:00",
+                "time": "2026-12-07T02:06:27+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "support": {
                     "source": "https://github.com/gppackagist/advanced-custom-fields-pro/tree/main",
                     "issues": "https://github.com/gppackagist/advanced-custom-fields-pro/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             }
         ]
     }

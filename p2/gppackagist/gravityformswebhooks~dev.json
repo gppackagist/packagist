@@ -8,21 +8,21 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/gravityformswebhooks.git",
-                    "reference": "6dd82110f2161c45d0662e34b7db85a651af1583"
+                    "reference": "c2a21fb967b511dff63eab95879f9353ba79d110"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/6dd82110f2161c45d0662e34b7db85a651af1583",
-                    "reference": "6dd82110f2161c45d0662e34b7db85a651af1583",
+                    "url": "https://api.github.com/repos/gppackagist/gravityformswebhooks/zipball/c2a21fb967b511dff63eab95879f9353ba79d110",
+                    "reference": "c2a21fb967b511dff63eab95879f9353ba79d110",
                     "shasum": ""
                 },
-                "time": "2026-11-27T02:47:37+00:00",
+                "time": "2026-12-07T02:06:16+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformswebhooks/tree/main"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             }
         ]
     }

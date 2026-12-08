@@ -3,27 +3,50 @@
         "gppackagist/bb-plugin-standard": [
             {
                 "name": "gppackagist/bb-plugin-standard",
+                "version": "dev-claude/bump-update-plugins-v1.1.3",
+                "version_normalized": "dev-claude/bump-update-plugins-v1.1.3",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:gppackagist/bb-plugin-standard.git",
+                    "reference": "47060fba1e1aaad949182dd7eb65e9d9756a4a59"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/gppackagist/bb-plugin-standard/zipball/47060fba1e1aaad949182dd7eb65e9d9756a4a59",
+                    "reference": "47060fba1e1aaad949182dd7eb65e9d9756a4a59",
+                    "shasum": ""
+                },
+                "time": "2026-12-07T01:57:46+00:00",
+                "type": "wordpress-plugin",
+                "support": {
+                    "source": "https://github.com/gppackagist/bb-plugin-standard/tree/claude/bump-update-plugins-v1.1.3",
+                    "issues": "https://github.com/gppackagist/bb-plugin-standard/issues"
+                },
+                "published-time": "2026-12-08T15:23:36+00:00"
+            },
+            {
+                "name": "gppackagist/bb-plugin-standard",
                 "version": "dev-main",
                 "version_normalized": "dev-main",
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/bb-plugin-standard.git",
-                    "reference": "a45441f9eed9c3e068c8c0ad10a045e971c934bd"
+                    "reference": "dfa3290ab0f871475672f5fd4163cfa9c9df9b9f"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/bb-plugin-standard/zipball/a45441f9eed9c3e068c8c0ad10a045e971c934bd",
-                    "reference": "a45441f9eed9c3e068c8c0ad10a045e971c934bd",
+                    "url": "https://api.github.com/repos/gppackagist/bb-plugin-standard/zipball/dfa3290ab0f871475672f5fd4163cfa9c9df9b9f",
+                    "reference": "dfa3290ab0f871475672f5fd4163cfa9c9df9b9f",
                     "shasum": ""
                 },
-                "time": "2026-11-27T02:47:27+00:00",
+                "time": "2026-12-07T02:06:30+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "support": {
                     "source": "https://github.com/gppackagist/bb-plugin-standard/tree/main",
                     "issues": "https://github.com/gppackagist/bb-plugin-standard/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             }
         ]
     }

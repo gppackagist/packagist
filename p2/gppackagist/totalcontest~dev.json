@@ -3,6 +3,31 @@
         "gppackagist/totalcontest": [
             {
                 "name": "gppackagist/totalcontest",
+                "version": "dev-claude/bump-update-plugins-v1.1.3",
+                "version_normalized": "dev-claude/bump-update-plugins-v1.1.3",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:gppackagist/totalcontest.git",
+                    "reference": "659e15e3db74b579aef5baba1104572f33ff9493"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/gppackagist/totalcontest/zipball/659e15e3db74b579aef5baba1104572f33ff9493",
+                    "reference": "659e15e3db74b579aef5baba1104572f33ff9493",
+                    "shasum": ""
+                },
+                "time": "2026-12-07T01:57:34+00:00",
+                "type": "wordpress-plugin",
+                "description": "Plugin name",
+                "homepage": "https://totalsuite.net/product/totalcontest",
+                "support": {
+                    "source": "https://github.com/gppackagist/totalcontest/tree/claude/bump-update-plugins-v1.1.3",
+                    "issues": "https://github.com/gppackagist/totalcontest/issues"
+                },
+                "published-time": "2026-12-08T15:23:36+00:00"
+            },
+            {
+                "name": "gppackagist/totalcontest",
                 "version": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
                 "version_normalized": "dev-dependabot/github_actions/actions/create-github-app-token-3.3.0",
                 "source": {
@@ -24,7 +49,7 @@
                     "source": "https://github.com/gppackagist/totalcontest/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0",
                     "issues": "https://github.com/gppackagist/totalcontest/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             },
             {
                 "name": "gppackagist/totalcontest",
@@ -33,15 +58,15 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/totalcontest.git",
-                    "reference": "54e429a36ff353d173945fff9f7c3238db0c7cf9"
+                    "reference": "e46cebd95bcb7b2e972d024d8712119a33e9df57"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/totalcontest/zipball/54e429a36ff353d173945fff9f7c3238db0c7cf9",
-                    "reference": "54e429a36ff353d173945fff9f7c3238db0c7cf9",
+                    "url": "https://api.github.com/repos/gppackagist/totalcontest/zipball/e46cebd95bcb7b2e972d024d8712119a33e9df57",
+                    "reference": "e46cebd95bcb7b2e972d024d8712119a33e9df57",
                     "shasum": ""
                 },
-                "time": "2026-11-27T02:47:22+00:00",
+                "time": "2026-12-07T02:06:19+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "Plugin name",
@@ -50,7 +75,7 @@
                     "source": "https://github.com/gppackagist/totalcontest/tree/main",
                     "issues": "https://github.com/gppackagist/totalcontest/issues"
                 },
-                "published-time": "2026-12-03T03:41:43+00:00"
+                "published-time": "2026-12-08T15:23:36+00:00"
             }
         ]
     }
