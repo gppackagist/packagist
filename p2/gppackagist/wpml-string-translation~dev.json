@@ -24,7 +24,7 @@
                     "source": "https://github.com/gppackagist/wpml-string-translation/tree/claude/bump-update-plugins-v1.1.3",
                     "issues": "https://github.com/gppackagist/wpml-string-translation/issues"
                 },
-                "published-time": "2026-12-16T15:17:01+00:00"
+                "published-time": "2026-12-16T15:19:26+00:00"
             },
             {
                 "name": "gppackagist/wpml-string-translation",
@@ -49,7 +49,7 @@
                     "source": "https://github.com/gppackagist/wpml-string-translation/tree/claude/pin-v1.1.1",
                     "issues": "https://github.com/gppackagist/wpml-string-translation/issues"
                 },
-                "published-time": "2026-12-16T15:17:01+00:00"
+                "published-time": "2026-12-16T15:19:26+00:00"
             },
             {
                 "name": "gppackagist/wpml-string-translation",
@@ -74,7 +74,7 @@
                     "source": "https://github.com/gppackagist/wpml-string-translation/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0",
                     "issues": "https://github.com/gppackagist/wpml-string-translation/issues"
                 },
-                "published-time": "2026-12-16T15:17:01+00:00"
+                "published-time": "2026-12-16T15:19:26+00:00"
             },
             {
                 "name": "gppackagist/wpml-string-translation",
@@ -83,24 +83,24 @@
                 "source": {
                     "type": "git",
                     "url": "git@github.com:gppackagist/wpml-string-translation.git",
-                    "reference": "74f6a26c1d25fb041dd893ac26491ea0db2a6149"
+                    "reference": "873f54b896f54e58727e86942ebaf8d3ee261d32"
                 },
                 "dist": {
                     "type": "zip",
-                    "url": "https://api.github.com/repos/gppackagist/wpml-string-translation/zipball/74f6a26c1d25fb041dd893ac26491ea0db2a6149",
-                    "reference": "74f6a26c1d25fb041dd893ac26491ea0db2a6149",
+                    "url": "https://api.github.com/repos/gppackagist/wpml-string-translation/zipball/873f54b896f54e58727e86942ebaf8d3ee261d32",
+                    "reference": "873f54b896f54e58727e86942ebaf8d3ee261d32",
                     "shasum": ""
                 },
-                "time": "2026-12-07T02:06:24+00:00",
+                "time": "2026-12-16T15:18:28+00:00",
                 "default-branch": true,
                 "type": "wordpress-plugin",
                 "description": "WPML String Translation",
                 "homepage": "https://wpml.org/",
                 "support": {
-                    "source": "https://github.com/gppackagist/wpml-string-translation/tree/main",
+                    "source": "https://github.com/gppackagist/wpml-string-translation/tree/6.0.0",
                     "issues": "https://github.com/gppackagist/wpml-string-translation/issues"
                 },
-                "published-time": "2026-12-16T15:17:01+00:00"
+                "published-time": "2026-12-16T15:19:26+00:00"
             }
         ]
     }
