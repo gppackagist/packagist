@@ -24,7 +24,7 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/5.1.0",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
             },
             {
                 "name": "gppackagist/sitepress-multilingual-cms",
@@ -49,7 +49,7 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/5.2.0",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
             },
             {
                 "name": "gppackagist/sitepress-multilingual-cms",
@@ -74,7 +74,7 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/5.3.0",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
             },
             {
                 "name": "gppackagist/sitepress-multilingual-cms",
@@ -99,7 +99,7 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/5.4.1",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
             },
             {
                 "name": "gppackagist/sitepress-multilingual-cms",
@@ -124,7 +124,7 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/5.4.2",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
             },
             {
                 "name": "gppackagist/sitepress-multilingual-cms",
@@ -149,7 +149,32 @@
                     "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/6.0.0",
                     "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
                 },
-                "published-time": "2026-12-16T15:19:26+00:00"
+                "published-time": "2026-12-17T10:55:10+00:00"
+            },
+            {
+                "name": "gppackagist/sitepress-multilingual-cms",
+                "version": "6.0.1",
+                "version_normalized": "6.0.1.0",
+                "source": {
+                    "type": "git",
+                    "url": "git@github.com:gppackagist/sitepress-multilingual-cms.git",
+                    "reference": "a05426b0bdee49468d67cf1b48d6b206539d752a"
+                },
+                "dist": {
+                    "type": "zip",
+                    "url": "https://api.github.com/repos/gppackagist/sitepress-multilingual-cms/zipball/a05426b0bdee49468d67cf1b48d6b206539d752a",
+                    "reference": "a05426b0bdee49468d67cf1b48d6b206539d752a",
+                    "shasum": ""
+                },
+                "time": "2026-12-17T10:54:00+00:00",
+                "type": "wordpress-plugin",
+                "description": "WPML Multilingual CMS",
+                "homepage": "https://wpml.org/",
+                "support": {
+                    "source": "https://github.com/gppackagist/sitepress-multilingual-cms/tree/6.0.1",
+                    "issues": "https://github.com/gppackagist/sitepress-multilingual-cms/issues"
+                },
+                "published-time": "2026-12-17T10:55:10+00:00"
             }
         ]
     }
