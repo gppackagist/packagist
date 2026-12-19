@@ -21,7 +21,7 @@
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformsturnstile/tree/dependabot/github_actions/actions/create-github-app-token-3.3.0"
                 },
-                "published-time": "2026-12-17T10:55:10+00:00"
+                "published-time": "2026-12-19T09:58:19+00:00"
             },
             {
                 "name": "gppackagist/gravityformsturnstile",
@@ -44,7 +44,7 @@
                 "support": {
                     "source": "https://github.com/gppackagist/gravityformsturnstile/tree/1.5.2"
                 },
-                "published-time": "2026-12-17T10:55:10+00:00"
+                "published-time": "2026-12-19T09:58:19+00:00"
             }
         ]
     }
